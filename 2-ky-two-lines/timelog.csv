@@ -1,0 +1,7 @@
+date,hours,description,refs,line
+2026-02-20,12,Parsed response body on HTTP errors,#823,L1
+2026-02-26,7.5,Hooks skipped when a Request is returned,#832,L2
+2026-03-23,10,Init hook,#841,L1
+2026-03-24,3,Upload progress where streams are not supported,#845,L2
+2026-03-25,8,Helper to replace options when extending,#846,L1
+2026-03-26,3.5,No error for opaque no-cors responses,#847,L2

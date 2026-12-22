@@ -1,0 +1,7 @@
+date,hours,description,refs,worked in us
+2025-02-04,14,"Array operators: contains, contained_by, overlap and len",#1877,no
+2025-02-06,6,Benchmarks for update queries,#1881,no
+2025-02-10,9,Fix annotation in ORDER BY of DISTINCT query,#1886,no
+2025-02-12,5,README and documentation,#1888,no
+2025-02-19,7,Reserved words in order_by,#1900,no
+2025-02-20,4,Call with the client's team about slow queries,,no

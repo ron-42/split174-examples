@@ -1,0 +1,7 @@
+date,hours,description,refs,worked in us,line
+2025-02-04,6,Friendlier error when only the pk field changes,#1873,no,L1
+2025-02-05,4,Replace a deprecated asyncio call,#1865,no,L1
+2025-02-07,12.5,Exception handlers and web framework upgrade,#1880 #1875,no,L1
+2025-02-18,8.5,Wrong foreign key on models with several m2m fields,#1897,no,L1
+2025-02-20,14.5,Type hint clean-up,#1884,no,L2
+2025-02-24,4,On-site workshop in Austin,,yes,L2
